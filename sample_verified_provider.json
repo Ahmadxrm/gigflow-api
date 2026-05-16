@@ -1,0 +1,13 @@
+{
+  "_id": "606d1f9b3f1a2c0015a4b321",
+  "fullName": "Verified Provider",
+  "email": "verified@example.com",
+  "phoneNumber": "+12025550123",
+  "skillCategory": "Design",
+  "gender": "Other",
+  "address": "100 Verified Ave",
+  "isVerified": true,
+  "createdAt": "2026-05-16T00:00:00.000Z",
+  "updatedAt": "2026-05-16T00:00:00.000Z",
+  "__v": 0
+}
